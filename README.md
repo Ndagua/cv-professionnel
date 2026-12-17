@@ -1,5 +1,17 @@
 # CV professionnel
 
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES_modules-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Licence](https://img.shields.io/badge/licence-MIT-green?style=flat-square)
+
+🔗 **Démo en ligne** : <!-- TODO : coller le lien GitHub Pages / Netlify ici -->
+💻 **Stack** : React, Vite, JavaScript (ES modules), CSS d'impression
+
+<!-- TODO : ajouter une capture d'écran
+![Capture d'écran du CV](docs/capture.png)
+-->
+
 Application web de présentation d’un CV, réalisée avec **React** et **Vite**.
 Elle affiche les informations professionnelles dans une mise en page responsive
 et permet d’imprimer le CV ou de l’enregistrer en PDF depuis le navigateur.
