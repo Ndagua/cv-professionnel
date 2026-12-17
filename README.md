@@ -5,7 +5,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES_modules-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Licence](https://img.shields.io/badge/licence-MIT-green?style=flat-square)
 
-🔗 **Démo en ligne** : <!-- TODO : coller le lien GitHub Pages / Netlify ici -->
+🔗 **Démo en ligne** : https://ndagua.github.io/cv-professionnel/
 💻 **Stack** : React, Vite, JavaScript (ES modules), CSS d'impression
 
 <!-- TODO : ajouter une capture d'écran
