@@ -8,9 +8,7 @@
 🔗 **Démo en ligne** : https://ndagua.github.io/cv-professionnel/
 💻 **Stack** : React, Vite, JavaScript (ES modules), CSS d'impression
 
-<!-- TODO : ajouter une capture d'écran
 ![Capture d'écran du CV](docs/capture.png)
--->
 
 Application web de présentation d’un CV, réalisée avec **React** et **Vite**.
 Elle affiche les informations professionnelles dans une mise en page responsive
